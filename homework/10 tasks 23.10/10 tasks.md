@@ -72,15 +72,61 @@ Restock html
 ![adonet](https://github.com/makishnaki/AdoNet/blob/main/homework/10%20tasks%2023.10/screens/Screenshot_26.png)
 
 ## 6. «Сырое» чтение через NpgsqlDataReader
+DbHelper   
+![adonet](https://github.com/makishnaki/AdoNet/blob/main/homework/10%20tasks%2023.10/screens/Screenshot_27.png)
+
+PartsController   
+![adonet](https://github.com/makishnaki/AdoNet/blob/main/homework/10%20tasks%2023.10/screens/Screenshot_28.png)
+
+Raw   
+![adonet](https://github.com/makishnaki/AdoNet/blob/main/homework/10%20tasks%2023.10/screens/Screenshot_29.png)
+
+Вывод   
+![adonet](https://github.com/makishnaki/AdoNet/blob/main/homework/10%20tasks%2023.10/screens/Screenshot_30.png)
 
 
 ## 7. DataTable через NpgsqlDataAdapter
+Table   
+![adonet](https://github.com/makishnaki/AdoNet/blob/main/homework/10%20tasks%2023.10/screens/Screenshot_31.png)
 
+Dataset   
+![adonet](https://github.com/makishnaki/AdoNet/blob/main/homework/10%20tasks%2023.10/screens/Screenshot_32.png)
+
+Вывод   
+![adonet](https://github.com/makishnaki/AdoNet/blob/main/homework/10%20tasks%2023.10/screens/Screenshot_33.png)
+![adonet](https://github.com/makishnaki/AdoNet/blob/main/homework/10%20tasks%2023.10/screens/Screenshot_34.png)
 
 ## 8. Асинхронная версия GetAllParts
+DbHelper   
+![adonet](https://github.com/makishnaki/AdoNet/blob/main/homework/10%20tasks%2023.10/screens/Screenshot_36.png)
 
+PartsController   
+![adonet](https://github.com/makishnaki/AdoNet/blob/main/homework/10%20tasks%2023.10/screens/Screenshot_37.png)
 
 ## 9. Обработка уникального ограничения (SqlState)
+DbHelper   
+![adonet](https://github.com/makishnaki/AdoNet/blob/main/homework/10%20tasks%2023.10/screens/Screenshot_38.png)
 
+PartsController   
+![adonet](https://github.com/makishnaki/AdoNet/blob/main/homework/10%20tasks%2023.10/screens/Screenshot_39.png)
+
+create  
+![adonet](https://github.com/makishnaki/AdoNet/blob/main/homework/10%20tasks%2023.10/screens/Screenshot_40.png)
+
+Вывод   
+![adonet](https://github.com/makishnaki/AdoNet/blob/main/homework/10%20tasks%2023.10/screens/Screenshot_41.png)
 
 ## 10. Пул соединений и Maximum Pool Size
+DbHelper   
+![adonet](https://github.com/makishnaki/AdoNet/blob/main/homework/10%20tasks%2023.10/screens/Screenshot_42.png)
+![adonet](https://github.com/makishnaki/AdoNet/blob/main/homework/10%20tasks%2023.10/screens/Screenshot_43.png)
+
+PartsController   
+![adonet](https://github.com/makishnaki/AdoNet/blob/main/homework/10%20tasks%2023.10/screens/Screenshot_44.png)
+
+Вывод   
+![adonet](https://github.com/makishnaki/AdoNet/blob/main/homework/10%20tasks%2023.10/screens/Screenshot_45.png)
+
+бд    
+![adonet](https://github.com/makishnaki/AdoNet/blob/main/homework/10%20tasks%2023.10/screens/Screenshot_46.png)
+![adonet](https://github.com/makishnaki/AdoNet/blob/main/homework/10%20tasks%2023.10/screens/Screenshot_47.png)
