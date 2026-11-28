@@ -64,7 +64,12 @@ Index
 ![adonet](https://github.com/makishnaki/AdoNet/blob/main/homework/10%20tasks%2023.10/screens/Screenshot_23.png)
 
 ## 5. Массовое поступление товара с откатом при ошибке
+Restock html   
+![adonet](https://github.com/makishnaki/AdoNet/blob/main/homework/10%20tasks%2023.10/screens/Screenshot_24.png)
 
+Вывод   
+![adonet](https://github.com/makishnaki/AdoNet/blob/main/homework/10%20tasks%2023.10/screens/Screenshot_25.png)
+![adonet](https://github.com/makishnaki/AdoNet/blob/main/homework/10%20tasks%2023.10/screens/Screenshot_26.png)
 
 ## 6. «Сырое» чтение через NpgsqlDataReader
 
