@@ -1,1 +1,44 @@
+# 10 задач по ADO.NET для проекта «Автозапчасти»
 
+## 1. Поиск запчастей по названию и артикулу
+бд   
+![adonet](https://github.com/makishnaki/AdoNet/blob/main/homework/10%20tasks%2023.10/screens/Screenshot_1.png)
+
+DbHelper   
+![adonet](https://github.com/makishnaki/AdoNet/blob/main/homework/10%20tasks%2023.10/screens/Screenshot_3.png)
+
+PartsController   
+![adonet](https://github.com/makishnaki/AdoNet/blob/main/homework/10%20tasks%2023.10/screens/Screenshot_4.png)
+
+Index   
+![adonet](https://github.com/makishnaki/AdoNet/blob/main/homework/10%20tasks%2023.10/screens/Screenshot_5.png)
+
+Вывод   
+![adonet](https://github.com/makishnaki/AdoNet/blob/main/homework/10%20tasks%2023.10/screens/Screenshot_2.png)
+![adonet](https://github.com/makishnaki/AdoNet/blob/main/homework/10%20tasks%2023.10/screens/Screenshot_6.png)
+
+## 2. Удаление запчасти с проверкой результата
+
+
+## 3. Статистика по складу одним запросом
+
+
+## 4. Оформление заказа в транзакции
+
+
+## 5. Массовое поступление товара с откатом при ошибке
+
+
+## 6. «Сырое» чтение через NpgsqlDataReader
+
+
+## 7. DataTable через NpgsqlDataAdapter
+
+
+## 8. Асинхронная версия GetAllParts
+
+
+## 9. Обработка уникального ограничения (SqlState)
+
+
+## 10. Пул соединений и Maximum Pool Size
