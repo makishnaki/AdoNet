@@ -33,6 +33,17 @@ Index
 ![adonet](https://github.com/makishnaki/AdoNet/blob/main/homework/10%20tasks%2023.10/screens/Screenshot_12.png)
 
 ## 3. Статистика по складу одним запросом
+DbHelper   
+![adonet](https://github.com/makishnaki/AdoNet/blob/main/homework/10%20tasks%2023.10/screens/Screenshot_13.png)
+
+PartsController   
+![adonet](https://github.com/makishnaki/AdoNet/blob/main/homework/10%20tasks%2023.10/screens/Screenshot_14.png)
+
+Stats   
+![adonet](https://github.com/makishnaki/AdoNet/blob/main/homework/10%20tasks%2023.10/screens/Screenshot_15.png)
+
+Вывод   
+![adonet](https://github.com/makishnaki/AdoNet/blob/main/homework/10%20tasks%2023.10/screens/Screenshot_16.png)
 
 
 ## 4. Оформление заказа в транзакции
