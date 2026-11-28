@@ -69,15 +69,25 @@ services:
 
 ## Билет 1 — «Интернет-магазин: каталог товаров»
 
-1 эндпоинт
 ![audit](https://github.com/makishnaki/AdoNet/blob/main/practic/screens/ййй.png)   
 создание и заполнение таблиц бд
 
-![audit](https://github.com/makishnaki/AdoNet/blob/main/practic/screens/ййй1.png)   
+![audit](https://github.com/makishnaki/AdoNet/blob/main/practic/screens/Screenshot_53.png)   
 файлы проекта
 
-![audit](https://github.com/makishnaki/AdoNet/blob/main/practic/screens/ййй2.png)   
-1 эндпоинт
+### 4 эндпоинта
+![audit](https://github.com/makishnaki/AdoNet/blob/main/practic/screens/Screenshot_48.png)    
+![audit](https://github.com/makishnaki/AdoNet/blob/main/practic/screens/Screenshot_49.png)    
+![audit](https://github.com/makishnaki/AdoNet/blob/main/practic/screens/Screenshot_50.png)    
 
-![audit](https://github.com/makishnaki/AdoNet/blob/main/practic/screens/ййй3.png)   
-проверка локалхост
+### Доп задание 1.1 и 1.2   
+![audit](https://github.com/makishnaki/AdoNet/blob/main/practic/screens/Screenshot_51.png)    
+![audit](https://github.com/makishnaki/AdoNet/blob/main/practic/screens/Screenshot_52.png)    
+
+
+### проверки локалхост
+![audit](https://github.com/makishnaki/AdoNet/blob/main/practic/screens/Screenshot_56.png)    
+![audit](https://github.com/makishnaki/AdoNet/blob/main/practic/screens/Screenshot_57.png)    
+![audit](https://github.com/makishnaki/AdoNet/blob/main/practic/screens/Screenshot_58.png)    
+![audit](https://github.com/makishnaki/AdoNet/blob/main/practic/screens/Screenshot_59.png)    
+![audit](https://github.com/makishnaki/AdoNet/blob/main/practic/screens/Screenshot_60.png)    
