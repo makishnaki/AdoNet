@@ -1,9 +1,6 @@
 # 10 задач по ADO.NET для проекта «Автозапчасти»
 
 ## 1. Поиск запчастей по названию и артикулу
-бд   
-![adonet](https://github.com/makishnaki/AdoNet/blob/main/homework/10%20tasks%2023.10/screens/Screenshot_1.png)
-
 DbHelper   
 ![adonet](https://github.com/makishnaki/AdoNet/blob/main/homework/10%20tasks%2023.10/screens/Screenshot_74.png)
 
