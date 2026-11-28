@@ -22,3 +22,10 @@ shop-docker/
         └── Create.cshtml
 ```
 
+## Запуск   
+![build](https://github.com/makishnaki/AdoNet/blob/main/homework/FirstProgect%2022.10/screens/Screenshot_62.png)   
+![build](https://github.com/makishnaki/AdoNet/blob/main/homework/FirstProgect%2022.10/screens/Screenshot_61.png)   
+![build](https://github.com/makishnaki/AdoNet/blob/main/homework/FirstProgect%2022.10/screens/Screenshot_63.png)   
+
+## Файлы
+![build](https://github.com/makishnaki/AdoNet/blob/main/homework/FirstProgect%2022.10/screens/Screenshot_64.png)   
