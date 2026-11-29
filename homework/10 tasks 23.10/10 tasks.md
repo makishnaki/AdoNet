@@ -37,22 +37,21 @@ Stats
 ![adonet](https://github.com/makishnaki/AdoNet/blob/main/homework/10%20tasks%2023.10/screens/Screenshot_84.png)
 
 ## 4. Оформление заказа в транзакции
-бд   
-![adonet](https://github.com/makishnaki/AdoNet/blob/main/homework/10%20tasks%2023.10/screens/Screenshot_17.png)
-
 DbHelper   
-![adonet](https://github.com/makishnaki/AdoNet/blob/main/homework/10%20tasks%2023.10/screens/Screenshot_18.png)
-![adonet](https://github.com/makishnaki/AdoNet/blob/main/homework/10%20tasks%2023.10/screens/Screenshot_19.png)
+![adonet](https://github.com/makishnaki/AdoNet/blob/main/homework/10%20tasks%2023.10/screens/Screenshot_85.png)   
+![adonet](https://github.com/makishnaki/AdoNet/blob/main/homework/10%20tasks%2023.10/screens/Screenshot_86.png)   
 
 PartsController   
-![adonet](https://github.com/makishnaki/AdoNet/blob/main/homework/10%20tasks%2023.10/screens/Screenshot_20.png)
+![adonet](https://github.com/makishnaki/AdoNet/blob/main/homework/10%20tasks%2023.10/screens/Screenshot_87.png)
 
 Index   
-![adonet](https://github.com/makishnaki/AdoNet/blob/main/homework/10%20tasks%2023.10/screens/Screenshot_21.png)
+![adonet](https://github.com/makishnaki/AdoNet/blob/main/homework/10%20tasks%2023.10/screens/Screenshot_88.png)
 
 Вывод   
-![adonet](https://github.com/makishnaki/AdoNet/blob/main/homework/10%20tasks%2023.10/screens/Screenshot_22.png)
-![adonet](https://github.com/makishnaki/AdoNet/blob/main/homework/10%20tasks%2023.10/screens/Screenshot_23.png)
+![adonet](https://github.com/makishnaki/AdoNet/blob/main/homework/10%20tasks%2023.10/screens/Screenshot_89.png)
+![adonet](https://github.com/makishnaki/AdoNet/blob/main/homework/10%20tasks%2023.10/screens/Screenshot_90.png)
+![adonet](https://github.com/makishnaki/AdoNet/blob/main/homework/10%20tasks%2023.10/screens/Screenshot_91.png)
+![adonet](https://github.com/makishnaki/AdoNet/blob/main/homework/10%20tasks%2023.10/screens/Screenshot_92.png)
 
 ## 5. Массовое поступление товара с откатом при ошибке
 Restock html   
