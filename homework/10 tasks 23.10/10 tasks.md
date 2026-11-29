@@ -10,18 +10,18 @@ DbHelper
 
 ## 2. Удаление запчасти с проверкой результата
 DbHelper   
-![adonet](https://github.com/makishnaki/AdoNet/blob/main/homework/10%20tasks%2023.10/screens/Screenshot_7.png)
+![adonet](https://github.com/makishnaki/AdoNet/blob/main/homework/10%20tasks%2023.10/screens/Screenshot_75.png)
 
 PartsController   
-![adonet](https://github.com/makishnaki/AdoNet/blob/main/homework/10%20tasks%2023.10/screens/Screenshot_8.png)
+![adonet](https://github.com/makishnaki/AdoNet/blob/main/homework/10%20tasks%2023.10/screens/Screenshot_76.png)
 
 Index   
-![adonet](https://github.com/makishnaki/AdoNet/blob/main/homework/10%20tasks%2023.10/screens/Screenshot_9.png)
+![adonet](https://github.com/makishnaki/AdoNet/blob/main/homework/10%20tasks%2023.10/screens/Screenshot_77.png)
 
 Вывод   
-![adonet](https://github.com/makishnaki/AdoNet/blob/main/homework/10%20tasks%2023.10/screens/Screenshot_10.png)
-![adonet](https://github.com/makishnaki/AdoNet/blob/main/homework/10%20tasks%2023.10/screens/Screenshot_11.png)
-![adonet](https://github.com/makishnaki/AdoNet/blob/main/homework/10%20tasks%2023.10/screens/Screenshot_12.png)
+![adonet](https://github.com/makishnaki/AdoNet/blob/main/homework/10%20tasks%2023.10/screens/Screenshot_78.png)
+![adonet](https://github.com/makishnaki/AdoNet/blob/main/homework/10%20tasks%2023.10/screens/Screenshot_79.png)
+![adonet](https://github.com/makishnaki/AdoNet/blob/main/homework/10%20tasks%2023.10/screens/Screenshot_80.png)
 
 ## 3. Статистика по складу одним запросом
 DbHelper   
