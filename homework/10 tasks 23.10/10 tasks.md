@@ -85,31 +85,31 @@ Raw
 
 ## 7. DataTable через NpgsqlDataAdapter
 Table   
-![adonet](https://github.com/makishnaki/AdoNet/blob/main/homework/10%20tasks%2023.10/screens/Screenshot_31.png)
+![adonet](https://github.com/makishnaki/AdoNet/blob/main/homework/10%20tasks%2023.10/screens/Screenshot_106.png)
 
 Dataset   
-![adonet](https://github.com/makishnaki/AdoNet/blob/main/homework/10%20tasks%2023.10/screens/Screenshot_32.png)
+![adonet](https://github.com/makishnaki/AdoNet/blob/main/homework/10%20tasks%2023.10/screens/Screenshot_107.png)
 
 Вывод   
-![adonet](https://github.com/makishnaki/AdoNet/blob/main/homework/10%20tasks%2023.10/screens/Screenshot_33.png)
-![adonet](https://github.com/makishnaki/AdoNet/blob/main/homework/10%20tasks%2023.10/screens/Screenshot_34.png)
+![adonet](https://github.com/makishnaki/AdoNet/blob/main/homework/10%20tasks%2023.10/screens/Screenshot_108.png)
+![adonet](https://github.com/makishnaki/AdoNet/blob/main/homework/10%20tasks%2023.10/screens/Screenshot_109.png)
 
 ## 8. Асинхронная версия GetAllParts
 DbHelper   
-![adonet](https://github.com/makishnaki/AdoNet/blob/main/homework/10%20tasks%2023.10/screens/Screenshot_36.png)
+![adonet](https://github.com/makishnaki/AdoNet/blob/main/homework/10%20tasks%2023.10/screens/Screenshot_110.png)
 
 PartsController   
-![adonet](https://github.com/makishnaki/AdoNet/blob/main/homework/10%20tasks%2023.10/screens/Screenshot_37.png)
+![adonet](https://github.com/makishnaki/AdoNet/blob/main/homework/10%20tasks%2023.10/screens/Screenshot_111.png)
 
 ## 9. Обработка уникального ограничения (SqlState)
 DbHelper   
-![adonet](https://github.com/makishnaki/AdoNet/blob/main/homework/10%20tasks%2023.10/screens/Screenshot_38.png)
+![adonet](https://github.com/makishnaki/AdoNet/blob/main/homework/10%20tasks%2023.10/screens/Screenshot_112.png)
 
 PartsController   
-![adonet](https://github.com/makishnaki/AdoNet/blob/main/homework/10%20tasks%2023.10/screens/Screenshot_39.png)
+![adonet](https://github.com/makishnaki/AdoNet/blob/main/homework/10%20tasks%2023.10/screens/Screenshot_113.png)
 
 create  
-![adonet](https://github.com/makishnaki/AdoNet/blob/main/homework/10%20tasks%2023.10/screens/Screenshot_40.png)
+![adonet](https://github.com/makishnaki/AdoNet/blob/main/homework/10%20tasks%2023.10/screens/Screenshot_114.png)
 
 Вывод   
 ![adonet](https://github.com/makishnaki/AdoNet/blob/main/homework/10%20tasks%2023.10/screens/Screenshot_41.png)
@@ -124,7 +124,3 @@ PartsController
 
 Вывод   
 ![adonet](https://github.com/makishnaki/AdoNet/blob/main/homework/10%20tasks%2023.10/screens/Screenshot_45.png)
-
-бд    
-![adonet](https://github.com/makishnaki/AdoNet/blob/main/homework/10%20tasks%2023.10/screens/Screenshot_46.png)
-![adonet](https://github.com/makishnaki/AdoNet/blob/main/homework/10%20tasks%2023.10/screens/Screenshot_47.png)
