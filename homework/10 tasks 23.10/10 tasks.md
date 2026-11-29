@@ -71,16 +71,16 @@ Restock html
 
 ## 6. «Сырое» чтение через NpgsqlDataReader
 DbHelper   
-![adonet](https://github.com/makishnaki/AdoNet/blob/main/homework/10%20tasks%2023.10/screens/Screenshot_99.png)
-
-PartsController   
 ![adonet](https://github.com/makishnaki/AdoNet/blob/main/homework/10%20tasks%2023.10/screens/Screenshot_100.png)
 
-Raw   
+PartsController   
 ![adonet](https://github.com/makishnaki/AdoNet/blob/main/homework/10%20tasks%2023.10/screens/Screenshot_101.png)
 
-Вывод   
+Raw   
 ![adonet](https://github.com/makishnaki/AdoNet/blob/main/homework/10%20tasks%2023.10/screens/Screenshot_102.png)
+
+Вывод   
+![adonet](https://github.com/makishnaki/AdoNet/blob/main/homework/10%20tasks%2023.10/screens/Screenshot_103.png)
 
 
 ## 7. DataTable через NpgsqlDataAdapter
